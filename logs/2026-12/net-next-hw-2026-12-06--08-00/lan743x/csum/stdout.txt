@@ -1,0 +1,72 @@
+# WARN: LOCAL_V6 fc00:100::1 not configured with nodad
+# Interface: enp135s0, driver: lan743x
+TAP version 13
+1..12
+ok 1 csum.ipv4_rx_tcp
+ok 2 csum.ipv4_rx_tcp_invalid
+ok 3 csum.ipv4_rx_udp
+# Exception| Traceback (most recent call last):
+# Exception|   File "/home/validation1/testrunner/repository/ksft/net/lib/py/ksft.py", line 440, in ksft_run
+# Exception|     func(*args)
+# Exception|     ~~~~^^^^^^^
+# Exception|   File "/home/validation1/testrunner/repository/ksft/drivers/net/hw/csum.py", line 59, in f
+# Exception|     test_receive(cfg, ipver, extra_args)
+# Exception|     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+# Exception|   File "/home/validation1/testrunner/repository/ksft/drivers/net/hw/csum.py", line 22, in test_receive
+# Exception|     with bkg(rx_cmd, exit_wait=True):
+# Exception|          ~~~^^^^^^^^^^^^^^^^^^^^^^^^
+# Exception|   File "/home/validation1/testrunner/repository/ksft/net/lib/py/utils.py", line 208, in __exit__
+# Exception|     return self.process(terminate=terminate, fail=self.check_fail,
+# Exception|            ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+# Exception|                         expect_fail=self.expect_fail)
+# Exception|                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+# Exception|   File "/home/validation1/testrunner/repository/ksft/net/lib/py/utils.py", line 137, in process
+# Exception|     raise CmdExitFailure("Command failed", self)
+# Exception| net.lib.py.utils.CmdExitFailure: Command failed
+# Exception| CMD: /home/validation1/testrunner/repository/ksft/net/lib/csum -i enp135s0 -n 100 -4 -S 192.168.100.2 -D 192.168.100.1 -r 1 -R -E
+# Exception|   EXIT: 1
+# Exception|   STDERR: rx: pkt: sport=33000 len=108 csum=0x1ec0 verify=0xc27f
+# Exception|           rx: pkt: sport=33000 len=415 csum=0x35f5 verify=0x9415
+# Exception|           rx: pkt: sport=33000 len=779 csum=0xa574 verify=0xb516
+# Exception|           rx: pkt: sport=33000 len=876 csum=0x4f17 verify=0x61d1
+# Exception|           rx: pkt: sport=33000 len=1025 csum=0xbab3 verify=0x8a98
+# Exception|           rx: pkt: sport=33000 len=837 csum=0x9902 verify=0xcdfa
+# Exception|           rx: pkt: sport=33000 len=889 csum=0x31d0 verify=0x9c5f
+# Exception|           rx: pkt: sport=33000 len=252 csum=0xe393 verify=0x38d8
+# Exception|           rx: pkt: sport=33000 len=688 csum=0xc061 verify=0x7f3c
+# Exception|           rx: pkt: sport=33000 len=638 csum=0xca50 verify=0x6b5e
+# Exception|           rx: pkt: sport=33000 len=365 csum=0xb35c verify=0x9946
+# Exception|           rx: pkt: sport=33000 len=785 csum=0x9187 verify=0xdcf0
+# Exception|           rx: pkt: sport=33000 len=153 csum=0x657a verify=0x350b
+# Exception|           rx: pkt: sport=33000 len=475 csum=0x73bf verify=0x1881
+# Exception|           rx: pkt: sport=33000 len=325 csum=0x7948 verify=0xd6f
+# Exception|           rx: pkt: sport=33000 len=234 csum=0x8513 verify=0xf5d8
+# Exception|           rx: pkt: sport=33000 len=772 csum=0x8a9b verify=0xeac8
+# Exception|           rx: pkt: sport=33000 len=99 csum=0x3dc5 verify=0x8475
+# Exception|           rx: pkt: sport=33000 len=109 csum=0x7d98 verify=0x4cf
+# Exception|           rx: pkt: sport=33000 len=722 csum=0x4480 verify=0x76ff
+# Exception|           rx: pkt: sport=33000 len=983 csum=0xe97e verify=0x2d02
+# Exception|           rx: pkt: sport=33000 len=174 csum=0x4f5a verify=0x614b
+# Exception|           rx: pkt: sport=33000 len=221 csum=0xf4a4 verify=0x16b6
+# Exception|           rx: pkt: sport=33000 len=464 csum=0x5441 verify=0x577d
+# Exception|           rx: pkt: sport=33000 len=957 csum=0xee5b verify=0x2348
+# Exception|           rx: pkt: sport=33000 len=387 csum=0x24e3 verify=0xb639
+# Exception|           rx: pkt: sport=33000 len=22 csum=0x5ad5 verify=0x4a55
+# Exception|           rx: pkt: sport=33000 len=229 csum=0xb47a verify=0x970a
+# Exception|           rx: pkt: sport=33000 len=597 csum=0x213e verify=0xbd83
+# Exception|           rx: pkt: sport=33000 len=695 csum=0x58b2 verify=0x4e9b
+# Exception|           rx: pkt: sport=33000 len=677 csum=0xffff verify=0x0
+# Exception|           pkt: good csum, while bad expected
+# Exception|           cmsg: expected bad csum, pf_packet returns valid
+# Exception|           /home/validation1/testrunner/repository/ksft/net/lib/csum: rx: errors at pf_packet: total=1 bad_csums=1 bad_valids=1
+# Exception| 
+not ok 4 csum.ipv4_rx_udp_invalid
+ok 5 csum.ipv4_tx_udp_csum_offload
+ok 6 csum.ipv4_tx_udp_zero_checksum
+ok 7 csum.ipv6_rx_tcp
+ok 8 csum.ipv6_rx_tcp_invalid
+ok 9 csum.ipv6_rx_udp
+ok 10 csum.ipv6_rx_udp_invalid
+ok 11 csum.ipv6_tx_udp_csum_offload
+ok 12 csum.ipv6_tx_udp_zero_checksum
+# Totals: pass:11 fail:1 xfail:0 xpass:0 skip:0 error:0
