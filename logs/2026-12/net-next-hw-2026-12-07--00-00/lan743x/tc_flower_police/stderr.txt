@@ -1,0 +1,13 @@
+Exception ignored while calling deallocator <function NetDrvEpEnv.__del__ at 0x73d0cb170510>:
+Traceback (most recent call last):
+  File "/home/validation1/testrunner/repository/ksft/drivers/net/lib/py/env.py", line 307, in __del__
+    if self._ns:
+AttributeError: 'NetDrvEpEnv' object has no attribute '_ns'
+Traceback (most recent call last):
+  File "/home/validation1/testrunner/repository/ksft/drivers/net/hw/tc_flower_police.py", line 833, in <module>
+    main()
+    ~~~~^^
+  File "/home/validation1/testrunner/repository/ksft/drivers/net/hw/tc_flower_police.py", line 807, in main
+    with NetDrvEpEnv(__file__, nsim_test=False) as cfg:
+         ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: NetDrvEpEnv.__init__() got an unexpected keyword argument 'nsim_test'. Did you mean 'sw_test'?
