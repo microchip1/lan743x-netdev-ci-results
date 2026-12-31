@@ -1,0 +1,124 @@
+# WARN: LOCAL_V6 fc00:100::1 not configured with nodad
+# Interface: enp135s0, driver: lan743x
+TAP version 13
+1..12
+ok 1 csum.ipv4_rx_tcp
+ok 2 csum.ipv4_rx_tcp_invalid
+ok 3 csum.ipv4_rx_udp
+ok 4 csum.ipv4_rx_udp_invalid
+ok 5 csum.ipv4_tx_udp_csum_offload
+ok 6 csum.ipv4_tx_udp_zero_checksum
+ok 7 csum.ipv6_rx_tcp
+ok 8 csum.ipv6_rx_tcp_invalid
+ok 9 csum.ipv6_rx_udp
+# Exception| Traceback (most recent call last):
+# Exception|   File "/home/validation1/testrunner/repository/ksft/net/lib/py/ksft.py", line 440, in ksft_run
+# Exception|     func(*args)
+# Exception|     ~~~~^^^^^^^
+# Exception|   File "/home/validation1/testrunner/repository/ksft/drivers/net/hw/csum.py", line 59, in f
+# Exception|     test_receive(cfg, ipver, extra_args)
+# Exception|     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+# Exception|   File "/home/validation1/testrunner/repository/ksft/drivers/net/hw/csum.py", line 22, in test_receive
+# Exception|     with bkg(rx_cmd, exit_wait=True):
+# Exception|          ~~~^^^^^^^^^^^^^^^^^^^^^^^^
+# Exception|   File "/home/validation1/testrunner/repository/ksft/net/lib/py/utils.py", line 208, in __exit__
+# Exception|     return self.process(terminate=terminate, fail=self.check_fail,
+# Exception|            ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+# Exception|                         expect_fail=self.expect_fail)
+# Exception|                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+# Exception|   File "/home/validation1/testrunner/repository/ksft/net/lib/py/utils.py", line 137, in process
+# Exception|     raise CmdExitFailure("Command failed", self)
+# Exception| net.lib.py.utils.CmdExitFailure: Command failed
+# Exception| CMD: /home/validation1/testrunner/repository/ksft/net/lib/csum -i enp135s0 -n 100 -6 -S fc00:100::2 -D fc00:100::1 -r 1 -R -E
+# Exception|   EXIT: 1
+# Exception|   STDERR: rx: pkt: sport=33000 len=108 csum=0x16f9 verify=0xd20d
+# Exception|           rx: pkt: sport=33000 len=208 csum=0xbacc verify=0x8a66
+# Exception|           rx: pkt: sport=33000 len=318 csum=0x1c02 verify=0xc7fb
+# Exception|           rx: pkt: sport=33000 len=381 csum=0x2255 verify=0xbb55
+# Exception|           rx: pkt: sport=33000 len=239 csum=0xb7c4 verify=0x9076
+# Exception|           rx: pkt: sport=33000 len=221 csum=0xb7f2 verify=0x901a
+# Exception|           rx: pkt: sport=33000 len=84 csum=0xb0ab verify=0x9ea8
+# Exception|           rx: pkt: sport=33000 len=408 csum=0x28ec verify=0xae27
+# Exception|           rx: pkt: sport=33000 len=1030 csum=0xebd4 verify=0x2856
+# Exception|           rx: pkt: sport=33000 len=37 csum=0x54dd verify=0x5645
+# Exception|           rx: pkt: sport=33000 len=391 csum=0x5a71 verify=0x4b1d
+# Exception|           rx: pkt: sport=33000 len=585 csum=0x78c4 verify=0xe77
+# Exception|           rx: pkt: sport=33000 len=55 csum=0xa7fd verify=0xb004
+# Exception|           rx: pkt: sport=33000 len=255 csum=0x985b verify=0xcf48
+# Exception|           rx: pkt: sport=33000 len=561 csum=0xa94 verify=0xead7
+# Exception|           rx: pkt: sport=33000 len=586 csum=0x4054 verify=0x7f57
+# Exception|           rx: pkt: sport=33000 len=612 csum=0x8201 verify=0xfbfc
+# Exception|           rx: pkt: sport=33000 len=209 csum=0xa53f verify=0xb580
+# Exception|           rx: pkt: sport=33000 len=108 csum=0x8b9b verify=0xe8c8
+# Exception|           rx: pkt: sport=33000 len=511 csum=0x6b54 verify=0x2957
+# Exception|           rx: pkt: sport=33000 len=985 csum=0x64a6 verify=0x36b3
+# Exception|           rx: pkt: sport=33000 len=940 csum=0x8b96 verify=0xe8d2
+# Exception|           rx: pkt: sport=33000 len=43 csum=0x9226 verify=0xdbb2
+# Exception|           rx: pkt: sport=33000 len=495 csum=0xd89f verify=0x4ec0
+# Exception|           rx: pkt: sport=33000 len=746 csum=0x947e verify=0xd702
+# Exception|           rx: pkt: sport=33000 len=204 csum=0xc256 verify=0x7b52
+# Exception|           rx: pkt: sport=33000 len=975 csum=0xcb7 verify=0xe691
+# Exception|           rx: pkt: sport=33000 len=812 csum=0x6c6 verify=0xf273
+# Exception|           rx: pkt: sport=33000 len=220 csum=0xe153 verify=0x3d58
+# Exception|           rx: pkt: sport=33000 len=673 csum=0x295e verify=0xad43
+# Exception|           rx: pkt: sport=33000 len=198 csum=0x918d verify=0xdce4
+# Exception|           rx: pkt: sport=33000 len=606 csum=0xfc10 verify=0x7de
+# Exception|           rx: pkt: sport=33000 len=225 csum=0xb861 verify=0x8f3c
+# Exception|           rx: pkt: sport=33000 len=633 csum=0x22b7 verify=0xba91
+# Exception|           rx: pkt: sport=33000 len=356 csum=0x486c verify=0x6f27
+# Exception|           rx: pkt: sport=33000 len=616 csum=0x8867 verify=0xef30
+# Exception|           rx: pkt: sport=33000 len=907 csum=0x1dd3 verify=0xc459
+# Exception|           rx: pkt: sport=33000 len=676 csum=0xe3b verify=0xe389
+# Exception|           rx: pkt: sport=33000 len=155 csum=0x3dd6 verify=0x8453
+# Exception|           rx: pkt: sport=33000 len=685 csum=0xea23 verify=0x2bb8
+# Exception|           rx: pkt: sport=33000 len=963 csum=0x1b05 verify=0xc9f5
+# Exception|           rx: pkt: sport=33000 len=334 csum=0xe0e3 verify=0x3e38
+# Exception|           rx: pkt: sport=33000 len=674 csum=0x3b09 verify=0x89ed
+# Exception|           rx: pkt: sport=33000 len=548 csum=0x6e21 verify=0x23bd
+# Exception|           rx: pkt: sport=33000 len=600 csum=0x11b5 verify=0xdc95
+# Exception|           rx: pkt: sport=33000 len=604 csum=0x2dec verify=0xa427
+# Exception|           rx: pkt: sport=33000 len=398 csum=0x5321 verify=0x59bd
+# Exception|           rx: pkt: sport=33000 len=861 csum=0xa7cc verify=0xb066
+# Exception|           rx: pkt: sport=33000 len=466 csum=0xfcc9 verify=0x66c
+# Exception|           rx: pkt: sport=33000 len=420 csum=0xf246 verify=0x1b72
+# Exception|           rx: pkt: sport=33000 len=861 csum=0x94ed verify=0xd624
+# Exception|           rx: pkt: sport=33000 len=731 csum=0x29cf verify=0xac61
+# Exception|           rx: pkt: sport=33000 len=1008 csum=0x5505 verify=0x55f5
+# Exception|           rx: pkt: sport=33000 len=52 csum=0x29bf verify=0xac81
+# Exception|           rx: pkt: sport=33000 len=708 csum=0x8b27 verify=0xe9b0
+# Exception|           rx: pkt: sport=33000 len=327 csum=0xf5a1 verify=0x14bc
+# Exception|           rx: pkt: sport=33000 len=74 csum=0x4570 verify=0x751f
+# Exception|           rx: pkt: sport=33000 len=997 csum=0x398b verify=0x8ce9
+# Exception|           rx: pkt: sport=33000 len=480 csum=0xbdb0 verify=0x849e
+# Exception|           rx: pkt: sport=33000 len=369 csum=0x3bcd verify=0x8865
+# Exception|           rx: pkt: sport=33000 len=208 csum=0x1f57 verify=0xc151
+# Exception|           rx: pkt: sport=33000 len=644 csum=0xd758 verify=0x514e
+# Exception|           rx: pkt: sport=33000 len=870 csum=0xff96 verify=0xd2
+# Exception|           rx: pkt: sport=33000 len=178 csum=0x2ce2 verify=0xa63b
+# Exception|           rx: pkt: sport=33000 len=155 csum=0xcff5 verify=0x6014
+# Exception|           rx: pkt: sport=33000 len=902 csum=0xeb54 verify=0x2956
+# Exception|           rx: pkt: sport=33000 len=855 csum=0xf1ce verify=0x1c62
+# Exception|           rx: pkt: sport=33000 len=843 csum=0xc750 verify=0x715e
+# Exception|           rx: pkt: sport=33000 len=911 csum=0x5e4e verify=0x4363
+# Exception|           rx: pkt: sport=33000 len=166 csum=0x46b4 verify=0x7297
+# Exception|           rx: pkt: sport=33000 len=323 csum=0x684e verify=0x2f63
+# Exception|           rx: pkt: sport=33000 len=362 csum=0x9796 verify=0xd0d2
+# Exception|           rx: pkt: sport=33000 len=346 csum=0xda70 verify=0x4b1e
+# Exception|           rx: pkt: sport=33000 len=387 csum=0xb7c8 verify=0x906e
+# Exception|           rx: pkt: sport=33000 len=757 csum=0xbabc verify=0x8a86
+# Exception|           rx: pkt: sport=33000 len=462 csum=0x58c9 verify=0x4e6d
+# Exception|           rx: pkt: sport=33000 len=135 csum=0xa3ea verify=0xb82a
+# Exception|           rx: pkt: sport=33000 len=225 csum=0x21ce verify=0xbc63
+# Exception|           rx: pkt: sport=33000 len=964 csum=0xaa13 verify=0xabd8
+# Exception|           rx: pkt: sport=33000 len=807 csum=0x5330 verify=0x599f
+# Exception|           rx: pkt: sport=33000 len=169 csum=0x48f3 verify=0x6e19
+# Exception|           rx: pkt: sport=33000 len=508 csum=0xe9f7 verify=0x2c10
+# Exception|           rx: pkt: sport=33000 len=19 csum=0xffff verify=0x0
+# Exception|           pkt: good csum, while bad expected
+# Exception|           cmsg: expected bad csum, pf_packet returns valid
+# Exception|           /home/validation1/testrunner/repository/ksft/net/lib/csum: rx: errors at pf_packet: total=1 bad_csums=1 bad_valids=1
+# Exception| 
+not ok 10 csum.ipv6_rx_udp_invalid
+ok 11 csum.ipv6_tx_udp_csum_offload
+ok 12 csum.ipv6_tx_udp_zero_checksum
+# Totals: pass:11 fail:1 xfail:0 xpass:0 skip:0 error:0
